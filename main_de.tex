@@ -27,7 +27,9 @@
 \usepackage[default,semibold]{sourcesans} % Use semibold for lighter emphasis.
 \usepackage[ngerman]{babel}
 \usepackage{ragged2e}
-\pdfmapfile{+SourceSansThree.map} % Register the installed Type 1 fonts for pdfLaTeX.
+\ifdefined\pdfmapfile
+  \pdfmapfile{+SourceSansThree.map} % Register Type 1 fonts for pdfLaTeX.
+\fi
 \usepackage{standalone}
 \moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
 \moderncvcolor{blue} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
@@ -41,6 +43,9 @@
 %\usepackage[utf8]{inputenc}
 
 %\usepackage{booktabs}
+\ifdefined\XeTeXversion
+  \defaultfontfeatures[FontAwesome]{Extension=.otf}
+\fi
 \usepackage{fontawesome}
 \usepackage{marvosym} % For cool symbols.
 %\usepackage{hyperref}
@@ -151,7 +156,7 @@
 
 \section{Berufserfahrung}
 
-\cventry{seit 10.2023}
+\cventry{10.2023 -- 12.2026}
 {Softwareentwickler - Autonomes Fahren}
 {IAV GmbH}
 {Berlin, Deutschland}
@@ -247,7 +252,7 @@
 
 \section{Zertifikate}
 
-\cvitem{Vsl. 10.2026}{Google Project Management Professional Certificate -- Google / Coursera (in Bearbeitung)}
+\cvitem{Vsl. 12.2026}{Google Project Management Professional Certificate -- Google / Coursera (in Bearbeitung)}
 \cvitem{09.2026}{Google AI Professional Certificate -- Google / Coursera}
 \cvitem{06.2025}{Generative AI for Software Developers Specialization -- IBM / Coursera}
 \cvitem{03.2021}{Functional Programming Principles in Scala -- EPFL / Coursera}

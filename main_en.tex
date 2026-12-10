@@ -4,11 +4,16 @@
 \usepackage[default,semibold]{sourcesans}
 \usepackage[english]{babel}
 \usepackage{ragged2e}
-\pdfmapfile{+SourceSansThree.map}
+\ifdefined\pdfmapfile
+  \pdfmapfile{+SourceSansThree.map}
+\fi
 \moderncvstyle{classic}
 \moderncvcolor{blue}
 \usepackage[scale=0.85]{geometry}
 \setlength{\hintscolumnwidth}{3.2cm}
+\ifdefined\XeTeXversion
+  \defaultfontfeatures[FontAwesome]{Extension=.otf}
+\fi
 \usepackage{fontawesome}
 \usepackage{marvosym}
 
@@ -56,7 +61,7 @@
 \cvitem{Languages}{English (C1), German (B1)}
 
 \section{Professional Experience}
-\cventry{Oct 2023 -- Present}
+\cventry{Oct 2023 -- Dec 2026}
 {Software Developer - Autonomous Driving}
 {IAV GmbH}{Berlin, Germany}{\textit{www.iav.com}}
 {\begin{itemize}
@@ -137,7 +142,7 @@
 \cvitem{Deployment}{Docker, Microsoft Azure, Firebase}
 
 \section{Certifications}
-\cvitem{Expected Oct 2026}{Google Project Management Professional Certificate -- Google / Coursera (in progress)}
+\cvitem{Expected Dec 2026}{Google Project Management Professional Certificate -- Google / Coursera (in progress)}
 \cvitem{Sep 2026}{Google AI Professional Certificate -- Google / Coursera}
 \cvitem{Jun 2025}{Generative AI for Software Developers Specialization -- IBM / Coursera}
 \cvitem{Mar 2021}{Functional Programming Principles in Scala -- EPFL / Coursera}
